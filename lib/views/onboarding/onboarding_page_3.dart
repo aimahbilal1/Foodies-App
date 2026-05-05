@@ -53,11 +53,12 @@ class Page3 extends StatelessWidget {
           style: TextStyle(fontSize: w(18), fontWeight: FontWeight.bold),
         ),
 
-        const Padding(
-          padding: EdgeInsets.all(16),
+        Padding(
+          padding: EdgeInsets.all(w(16)),
           child: Text(
             "Explore thousands of curated menus from top-rated local kitchens with lightning-fast checkout.",
             textAlign: TextAlign.center,
+            style: TextStyle(fontSize: w(14)),
           ),
         ),
 
