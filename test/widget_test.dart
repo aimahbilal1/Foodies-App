@@ -1,4 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:foodies_app/app.dart';
 import 'package:foodies_app/main.dart';
 
 void main() {
