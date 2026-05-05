@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:food_proj/main.dart';
+import 'package:foodies_app/main.dart';
 
 void main() {
   testWidgets('Splash screen loads correctly', (WidgetTester tester) async {
