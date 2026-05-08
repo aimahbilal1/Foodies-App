@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:foodies_app/core/size_config.dart';
+import 'package:foodies_app/core/app_colors.dart';
 import 'package:foodies_app/widgets/cta_button.dart';
 import 'package:foodies_app/widgets/dots_indicator.dart';
+import 'package:foodies_app/views/auth/sign_up.dart';
 
 class Page3 extends StatelessWidget {
   final VoidCallback onNext, onSkip;
@@ -21,13 +23,26 @@ class Page3 extends StatelessWidget {
           children: [
             Padding(
               padding: EdgeInsets.symmetric(horizontal: w(20)),
-              child: const Text("Foodies"),
+              child: Text(
+          "Foodies",
+          style: TextStyle(
+              fontSize: w(24),
+              color: AppColors.primary,
+              fontWeight: FontWeight.bold),
+        ),
             ),
             Padding(
               padding: EdgeInsets.symmetric(horizontal: w(20)),
               child: GestureDetector(
                 onTap: onSkip,
-                child: const Text("SKIP"),
+                child: Text(
+                  "SKIP",
+                  style: TextStyle(
+                    fontSize: w(14),
+                    color: AppColors.darkGray,
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
               ),
             ),
           ],
@@ -68,7 +83,17 @@ class Page3 extends StatelessWidget {
 
         Padding(
           padding: EdgeInsets.all(w(20)),
-          child: CTAButton(text: "Get Started", onTap: () {}),
+          child: CTAButton(
+  text: "Get Started",
+  onTap: () {
+    Navigator.pushReplacement(
+      context,
+      MaterialPageRoute(
+        builder: (context) => const SignupScreen(),
+      ),
+    );
+  },
+)
         )
       ],
     );
